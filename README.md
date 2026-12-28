@@ -7,6 +7,7 @@
 | `alex-smart-work` | 多 Agent 调度、worktree 隔离、boardctl 状态机与合流门禁。 |
 | `alex-monorepo` | 多产品 Qt C++ monorepo 结构、CMake 与 vcpkg 规范。 |
 | `alex-prototype2ui` | 将原型图确定性转换为 Qt Designer `.ui` 文件与界面清单。 |
+| `alex-spec-consensus` | 工作流、数据合同、UI 场景、测试案例与实施门禁的多方共识和追踪方法。 |
 
 ## 安装
 
